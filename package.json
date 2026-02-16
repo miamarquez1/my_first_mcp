@@ -1,0 +1,13 @@
+{
+  "name": "bookmark-manager-mcp",
+  "version": "1.0.0",
+  "description": "A simple MCP server that manages bookmarks for Claude Code",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}

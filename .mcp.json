@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bookmark-manager": {
+      "command": "node",
+      "args": ["/Users/miamarquez/mcp-projects/my-first-mcp/index.js"]
+    }
+  }
+}
